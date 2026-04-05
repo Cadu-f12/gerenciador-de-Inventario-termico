@@ -5,6 +5,7 @@ class Sensor:
         self.id: int = id;
         self.name: str = name;
         self.local: str = local;
+        self.temp: float = self.record_temp();
 
     def record_temp(self) -> float:
         temperature: float = random.uniform(-20.00, 35.00);
