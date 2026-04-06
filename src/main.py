@@ -45,6 +45,8 @@ while(user != -1):
 
         print("-"*30);
     else:
+        if(user == -1):
+            break;
         print("Opção inválida, tente novamente!");        
 
 
